@@ -1,10 +1,15 @@
 {
   "format" : 1,
   "networks" : [
-
+    {
+      "bytes" : 325784,
+      "file" : "cleanup-generic.spectranetwork",
+      "sha256" : "7e6f563e4ceaee1ea99d174f9f2da567e0b9cf8852a6f7cf5832d75de3ce4366",
+      "url" : "networks/cleanup-generic-7e6f563e4cea.spectranetwork"
+    }
   ],
   "plugin" : {
     "version" : "0.4"
   },
-  "published" : "2026-11-28T18:54:54Z"
+  "published" : "2026-11-29T12:28:28Z"
 }
